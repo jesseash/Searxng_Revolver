@@ -47,11 +47,11 @@ Testing gatling gun at http://localhost:8081/search with 5 queries...
 [1/5] PASS | Query: 'linux kernel architecture'
       Engine(s): ['google cse'] | Total Hits: 20 | Time: 0.53s
 --------------------------------------------------------------------------------
-   1. Linux Kernel documentation
+   1. Introduction — The Linux Kernel documentation
       https://github.io
-   2. Linux Kernel Architecture - Medium
+   2. Linux Kernel Architecture Overview | by Majidbasharat - Medium
       https://medium.com
-   3. Anatomy of Linux - IBM Developer
+   3. Anatomy of the Linux kernel - IBM Developer
       https://ibm.com
    ... (17 more hits)
 
@@ -61,7 +61,7 @@ Testing gatling gun at http://localhost:8081/search with 5 queries...
 --------------------------------------------------------------------------------
    1. Welcome to Python.org
       https://python.org
-   2. Download Python
+   2. Download Python | Python.org
       https://python.org
    3. Python 3.15 documentation
       https://python.org
@@ -85,9 +85,9 @@ Testing gatling gun at http://localhost:8081/search with 5 queries...
 --------------------------------------------------------------------------------
    1. Multi-stage builds - Docker Docs
       https://docker.com
-   2. Shrink your image - Docker Learn
+   2. Shrink your image with multi-stage builds | Docker Learn
       https://docker.com
-   3. Understanding Multi-Stage Builds - Blacksmith
+   3. Understanding Multi-Stage Docker Builds - Blacksmith
       https://blacksmith.sh
    ... (17 more hits)
 
@@ -97,7 +97,7 @@ Testing gatling gun at http://localhost:8081/search with 5 queries...
 --------------------------------------------------------------------------------
    1. Rust Programming Language
       https://rust-lang.org
-   2. Install Rust
+   2. Install Rust - Rust Programming Language
       https://rust-lang.org
    3. Rust Documentation
       https://rust-lang.org
