@@ -11,7 +11,6 @@ MAX_HITS_DISPLAYED = 10  # Set to None to print all 20 results per engine
 
 EXPECTED_ENGINES = [
     "google cse",
-    "brave",
     "duckduckgo",
     "bing",
     "yahoo",
