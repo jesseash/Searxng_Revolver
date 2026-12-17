@@ -45,130 +45,124 @@ Testing gatling gun at http://localhost:8081/search with 5 queries...
 
 ================================================================================
 [1/5] PASS | Query: 'linux kernel architecture'
-      Engine(s): ['google cse'] | Total Hits: 20 | Time: 0.53s
+      Engine(s): ['yahoo'] | Total Hits: 7 | Time: 0.82s
 --------------------------------------------------------------------------------
-   1. Introduction — The Linux Kernel documentation
-      https://linux-kernel-labs.github.io/refs/heads/master/lectures/intro.html
-   2. Linux Kernel Architecture Overview | by Majidbasharat - Medium
-      https://medium.com/@majidbasharat21/linux-kernel-architecture-overview-9566f9617049
-   3. Anatomy of the Linux kernel - IBM Developer
+   1. Anatomy of the Linux kernel - IBM Developer
       https://developer.ibm.com/articles/l-linux-kernel/
+   2. Architecture of Linux - GeeksforGeeks
+      https://www.geeksforgeeks.org/linux-unix/architecture-of-linux-operating-system/
+   3. Linux kernel - Wikipedia
+      https://en.wikipedia.org/wiki/Linux_kernel
    4. Linux Kernel - GeeksforGeeks
       https://www.geeksforgeeks.org/linux-unix/the-linux-kernel/
-   5. Linux Architecture and the Kernel - YouTube
-      https://www.youtube.com/watch?v=h_xSovNStSE
-   6. UnderStanding The Linux Kernel 3rd Edition
-      https://www.cs.utexas.edu/~rossbach/cs380p/papers/ulk3.pdf
-   7. Linux kernel architecture | PDF - Slideshare
-      https://www.slideshare.net/slideshow/linux-kernel-architecture-78996217/78996217
-   8. The Living Core: A Practical Overview of the Linux Kernel Architecture
-      https://www.linkedin.com/pulse/living-core-practical-overview-linux-kernel-architecture-moon-hee-lee-kbwqc
-   9. Linux Kernel Architecture: A Deep Dive for Beginners - YouTube
-      https://www.youtube.com/watch?v=nfgdJyL-Jmg
-  10. Linux kernel - Wikipedia
-      https://en.wikipedia.org/wiki/Linux_kernel
-  ... (10 more hits)
+   5. The Linux Kernel documentation
+      https://www.kernel.org/doc/html/latest/
+   6. What is the Linux kernel? - Red Hat
+      https://www.redhat.com/en/topics/linux/what-is-the-linux-kernel
+   7. CPU Architectures — The Linux Kernel documentation
+      https://www.kernel.org/doc/html/v5.15/arch.html
 
 ================================================================================
 [2/5] PASS | Query: 'python asyncio event loop'
-      Engine(s): ['bing'] | Total Hits: 10 | Time: 0.28s
+      Engine(s): ['google cse'] | Total Hits: 20 | Time: 0.51s
 --------------------------------------------------------------------------------
-   1. Welcome to Python.org
-      https://www.python.org/
-   2. Download Python | Python.org
-      https://www.python.org/downloads/
-   3. Online Python - IDE, Editor, Compiler, Interpreter
-      https://www.online-python.com/
-   4. Python Tutorial - W3Schools
-      https://www.w3schools.com/python/
-   5. Online Python Compiler (Editor) + Code Visualizer - Programiz
-      https://www.programiz.com/python-programming/online-compiler/
-   6. Python (programming language) - Wikipedia
-      https://en.wikipedia.org/wiki/Python_(programming_language)
-   7. Python 3.15 documentation
-      https://docs.python.org/
-   8. Python Cheat Sheet
-      https://realpython.com/cheatsheets/python/
-   9. Python Tutorial - GeeksforGeeks
-      https://www.geeksforgeeks.org/python/python-programming-language-tutorial/
-  10. The Python Tutorial — Python 3.15.3 documentation
-      https://docs.python.org/3/tutorial/index.html
-
-================================================================================
-[3/5] PASS | Query: 'kubernetes k3s networking'
-      Engine(s): ['yahoo'] | Total Hits: 7 | Time: 0.76s
---------------------------------------------------------------------------------
-   1. Networking - K3s
-      https://docs.k3s.io/networking
-   2. Kubernetes Networking Explained | Learn K3S
-      https://k3s.guide/docs/networking/kubernetes-networking-explained/
-   3. Basic Network Options - K3s
-      https://docs.k3s.io/networking/basic-network-options
-   4. Cluster Networking | Kubernetes
-      https://kubernetes.io/docs/concepts/cluster-administration/networking/
-   5. How to Handle K3s Networking - oneuptime.com
-      https://oneuptime.com/blog/post/2026-02-02-k3s-networking-guide/view
-   6. Network Policies | Kubernetes
-      https://kubernetes.io/docs/concepts/services-networking/network-policies/
-   7. K3s Ingress, Traefik, ServiceLB & Networking | Raff
-      https://rafftechnologies.com/learn/guides/k3s-networking-ingress-load-balancing
-
-================================================================================
-[4/5] PASS | Query: 'docker multi stage build'
-      Engine(s): ['google cse'] | Total Hits: 20 | Time: 0.30s
---------------------------------------------------------------------------------
-   1. Multi-stage builds - Docker Docs
-      https://docs.docker.com/build/building/multi-stage/
-   2. Shrink your image with multi-stage builds | Docker Learn
-      https://docs.docker.com/learn/content/shrink-your-image-with-multi-stage-builds/
-   3. Understanding Multi-Stage Docker Builds - Blacksmith
-      https://www.blacksmith.sh/blog/understanding-multi-stage-docker-builds
-   4. Docker multi-stage build. An effective strategy to build production
-      https://oluoch-odhiambo.medium.com/docker-multi-stage-build-an-effective-strategy-to-building-production-ready-docker-images-59fda6e94e0
-   5. What is an Multistage Dockerfile? - GeeksforGeeks
-      https://www.geeksforgeeks.org/devops/what-is-an-multistage-dockerfile/
-   6. How to Build Slim and Fast Docker Images with Multi-Stage Builds
-      https://www.freecodecamp.org/news/build-slim-fast-docker-images-with-multi-stage-builds/
-   7. Docker Multistage builds explained in 8 minutes - YouTube
-      https://www.youtube.com/watch?v=V0kTEk7YA70
-   8. Understanding Docker Multistage Builds - Earthly Blog
-      https://earthly.dev/blog/docker-multistage/
-   9. Shrink Your Docker Images by ~50% with Multi-Stage Builds
-      https://nickjanetakis.com/blog/shrink-your-docker-images-by-50-percent-with-multi-stage-builds
-  10. r/docker on Reddit: Should I use multi-stage Dockerfiles or separate ...
-      https://www.reddit.com/r/docker/comments/1l27pv4/should_i_use_multistage_dockerfiles_or_separate/
+   1. Event loop — Python 3.15.3 documentation
+      https://docs.python.org/3/library/asyncio-eventloop.html
+   2. Understanding Python's asyncio: A Deep Dive into the Event Loop
+      https://medium.com/delivus/understanding-pythons-asyncio-a-deep-dive-into-the-event-loop-89a6c5acbc84
+   3. Asyncio Architecture in Python: Event Loops, Tasks, and Futures ...
+      https://dev.to/imsushant12/asyncio-architecture-in-python-event-loops-tasks-and-futures-explained-4pn3
+   4. Python's asyncio: A Hands-On Walkthrough
+      https://realpython.com/async-io-python/
+   5. Asyncio Finally Explained: What the Event Loop Really Does
+      https://www.youtube.com/watch?v=RIVcqT2OGPA
+   6. Asyncio Event Loops Tutorial - TutorialEdge.net
+      https://tutorialedge.net/python/concurrency/asyncio-event-loops-tutorial/
+   7. How to Build Asyncio Event Loops in Python - OneUptime
+      https://oneuptime.com/blog/post/2026-01-30-how-to-build-asyncio-event-loops-in-python/view
+   8. When to use asyncio.get_running_loop() vs asyncio.get_event_loop ...
+      https://stackoverflow.com/questions/65206110/when-to-use-asyncio-get-running-loop-vs-asyncio-get-event-loop
+   9. Asyncio Explained: Event Loop & Tasks (Python 2026 Tutorial)
+      https://www.youtube.com/watch?v=TUBL6rDSNvM
+  10. asyncio — Asynchronous I/O — Python 3.15.3 documentation
+      https://docs.python.org/3/library/asyncio.html
   ... (10 more hits)
 
 ================================================================================
-[5/5] PASS | Query: 'rust memory safety'
-      Engine(s): ['bing'] | Total Hits: 10 | Time: 0.17s
+[3/5] PASS | Query: 'kubernetes k3s networking'
+      Engine(s): ['bing'] | Total Hits: 10 | Time: 0.22s
 --------------------------------------------------------------------------------
-   1. Rust Programming Language
-      https://rust-lang.org/
-   2. Rust - Explore, Build and Survive
-      https://rust.facepunch.com/
-   3. Rust - Play - Rust
-      https://rust.facepunch.com/play
-   4. Install Rust - Rust Programming Language
-      https://rust-lang.org/tools/install/
-   5. Save 50% on Rust on Steam
-      https://store.steampowered.com/app/252490/Rust/
-   6. Rust (programming language) - Wikipedia
-      https://en.wikipedia.org/wiki/Rust_(programming_language)
-   7. Rust Tutorial - W3Schools
-      https://www.w3schools.com/rust/
-   8. Rust - Wikipedia
-      https://en.wikipedia.org/wiki/Rust
-   9. rust-lang / rust: Empowering everyone to build reliable and ... - GitHub
-      https://github.com/rust-lang/rust
-  10. Rust Documentation
-      https://doc.rust-lang.org/
+   1. Pastebin.com - #1 paste tool since 2002!
+      https://pastebin.com/
+   2. Pastebin.com - Login Page
+      https://pastebin.com/site/login
+   3. NubeColectiva's Pastebin - Pastebin.com
+      https://pastebin.com/u/NubeColectiva
+   4. Bagagwa Multi Chain Exploit - Pastebin.com
+      https://pastebin.com/hrRgDXLL
+   5. Syntax Highlighting Languages - Pastebin.com
+      https://pastebin.com/languages
+   6. Pastes Archive - Pastebin.com
+      https://pastebin.com/archive/progress
+   7. Pastebin.com - Developers API
+      https://pastebin.com/doc_api
+   8. Audio's Pastebin - Pastebin.com
+      https://pastebin.com/u/audio
+   9. Angel_wolf's Pastebin - Pastebin.com
+      https://pastebin.com/u/Angel_wolf
+  10. P3luca96's Pastebin - Pastebin.com
+      https://pastebin.com/u/P3luca96
 
 ================================================================================
-Engines observed in order: ['google cse', 'bing', 'yahoo', 'google cse', 'bing']
-Unique engines hit:        3/5
+[4/5] PASS | Query: 'docker multi stage build'
+      Engine(s): ['yahoo'] | Total Hits: 7 | Time: 0.60s
+--------------------------------------------------------------------------------
+   1. Multi-stage builds | Docker Docs
+      https://docs.docker.com/build/building/multi-stage/
+   2. Shrink your image with multi-stage builds | Docker Learn
+      https://docs.docker.com/learn/content/shrink-your-image-with-multi-stage-builds/
+   3. What is an Multistage Dockerfile? - GeeksforGeeks
+      https://www.geeksforgeeks.org/devops/what-is-an-multistage-dockerfile/
+   4. Multi-Stage Builds - Docker
+      https://www.docker.com/blog/multi-stage-builds/
+   5. How to Build Smaller Container Images: Docker Multi-Stage ...
+      https://labs.iximiuz.com/tutorials/docker-multi-stage-builds
+   6. How to Build Slim and Fast Docker Images with Multi-Stage Builds
+      https://www.freecodecamp.org/news/build-slim-fast-docker-images-with-multi-stage-builds/
+   7. Docker multi-stage builds explained - Depot
+      https://depot.dev/blog/docker-multi-stage-builds
+
+================================================================================
+[5/5] PASS | Query: 'rust memory safety'
+      Engine(s): ['google cse'] | Total Hits: 20 | Time: 0.33s
+--------------------------------------------------------------------------------
+   1. What does memory-safe *actually* mean : r/rust - Reddit
+      https://www.reddit.com/r/rust/comments/1f59yz3/what_does_memorysafe_actually_mean/
+   2. Memory safety in Rust - CS 242
+      https://stanford-cs242.github.io/f18/lectures/05-1-rust-memory-safety.html
+   3. Rust (programming language) - Wikipedia
+      https://en.wikipedia.org/wiki/Rust_(programming_language)
+   4. Rust (despite the common understanding) is not a memory-safe ...
+      https://news.ycombinator.com/item?id=33820918
+   5. There's a Lot More to Rust Than Memory Safety
+      https://www.minres.com/theres-a-lot-more-to-rust-than-memory-safety/
+   6. Memory Safety for Skeptics - Communications of the ACM
+      https://cacm.acm.org/practice/memory-safety-for-skeptics/
+   7. Meet Safe and Unsafe - The Rustonomicon
+      https://doc.rust-lang.org/nomicon/meet-safe-and-unsafe.html
+   8. Rust memory safety explained | InfoWorld
+      https://www.infoworld.com/article/2336661/rust-memory-safety-explained.html
+   9. Memory Safety in Rust - AdaCore
+      https://www.adacore.com/blog/memory-safety-in-rust
+  10. Mastering Memory Safety: Rust's Defense Against Use After Free ...
+      https://www.youtube.com/watch?v=70i8N-fqmeY
+  ... (10 more hits)
+
+================================================================================
+Engines observed in order: ['yahoo', 'google cse', 'bing', 'yahoo', 'google cse']
+Unique engines hit:        3/4
 RESULT: PARTIAL/FAIL
-  - Engines not hit (may have returned 0 results & failed over): ['brave', 'duckduckgo']
+  - Engines not hit (may have returned 0 results & failed over): ['duckduckgo']
 
 --- Container [rotator] Logs ---
 [rotator] OK via engine='google cse' (20 results)
@@ -177,6 +171,13 @@ RESULT: PARTIAL/FAIL
 [rotator] OK via engine='yahoo' (7 results)
 [rotator] OK via engine='google cse' (20 results)
 [rotator] Attempt 1/4: engine='duckduckgo' returned 0 results (CAPTCHA), failing over to next least-recent engine...
+[rotator] OK via engine='bing' (10 results)
+[rotator] OK via engine='yahoo' (7 results)
+[rotator] OK via engine='google cse' (20 results)
+[rotator] Attempt 1/4: engine='duckduckgo' returned 0 results (CAPTCHA), failing over to next least-recent engine...
+[rotator] OK via engine='bing' (10 results)
+[rotator] OK via engine='yahoo' (7 results)
+[rotator] OK via engine='google cse' (20 results)
 ```
 
 > **Note:** When a search engine throws a CAPTCHA or returns zero results (as shown above with DuckDuckGo), the proxy server automatically fails over to the next least-recently-used engine in the queue.
