@@ -177,7 +177,7 @@ RESULT: PARTIAL/FAIL
 [rotator] OK via engine='yahoo' (7 results)
 [rotator] OK via engine='google cse' (20 results)
 [rotator] Attempt 1/4: engine='duckduckgo' returned 0 results (CAPTCHA), failing over to next least-recent engine...
-[rotator] OK via engine='bing' (10 results)
+```
 
 > **Note:** When a search engine throws a CAPTCHA or returns zero results (as shown above with DuckDuckGo), the proxy server automatically fails over to the next least-recently-used engine in the queue.
 
