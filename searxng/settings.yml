@@ -31,7 +31,7 @@ engines:
   - name: brave
     engine: brave
     shortcut: br
-    disabled: false
+    disabled: true
 
   - name: duckduckgo
     engine: duckduckgo
