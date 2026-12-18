@@ -10,16 +10,16 @@
 
 ## **Description**
 
-The **SearXNG Gatling Gun** was designed to solve the problem of hitting rate limits during heavy LLM prompt testing. The SearXNG engine runs on top of other search engines—in this instance, **Google**, **DuckDuckGo**, **Yahoo**, and **Bing** (with search API keys, it can run on many more). By default, SearXNG queries all configured search engines in parallel, which won’t do much good if your LLM prompt testing exhausts all four rate limits at once.
+The **SearXNG Revolver** was designed to solve the problem of hitting rate limits during heavy LLM prompt testing. The SearXNG engine runs on top of other search engines—in this instance, **Google**, **DuckDuckGo**, **Yahoo**, and **Bing** (with search API keys, it can run on many more). By default, SearXNG queries all configured search engines in parallel, which won’t do much good if your LLM prompt testing exhausts all four rate limits at once.
 
 The core idea here is similar to what Richard Gatling had in mind—only the culprit in this case isn't a single barrel overheating from rapid fire, but search endpoints hitting rate limits. The redistribution of resources to save time and money is an age-old problem, and how it is solved depends on the business and strategy required. This repository is meant purely as a **proof-of-concept demonstration** and serves as a single component in a larger architecture combining LLMs and MCP servers for web scraping.
 
 #### **Key Benefits & Architecture**
 * **Rate-Limit Reduction:** Rotating through 4 different search engines one at a time cuts your per-engine rate limit load to 1/4th.
 * **API Cost Optimization:** If you already have search API keys, you can integrate engines without keys to stretch free tiers and significantly reduce overall API usage rates.
-* **Proxy & Failover Routing:** The SearXNG Gatling Gun is built into the official SearXNG Docker image (`docker.io/searxng/searxng:latest`). It starts up as a proxy server before passing control over to SearXNG. It listens on port **`8081`** and programmatically routes query calls to SearXNG on port **`8080`** using a single search engine criterion per request.
+* **Proxy & Failover Routing:** The SearXNG Revolver is built into the official SearXNG Docker image (`docker.io/searxng/searxng:latest`). It starts up as a proxy server before passing control over to SearXNG. It listens on port **`8081`** and programmatically routes query calls to SearXNG on port **`8080`** using a single search engine criterion per request.
 
-> **Source Code Availability:** The source code for SearXNG Gatling Gun resides in a private repository where it can be viewed by Bokken LLC employees, collaborators, and prospective clients. The Docker image contains the compiled binary version of that same source code.
+> **Source Code Availability:** The source code for SearXNG Revolver resides in a private repository where it can be viewed by Bokken LLC employees, collaborators, and prospective clients. The Docker image contains the compiled binary version of that same source code.
 
 ---
 
@@ -36,86 +36,92 @@ sudo docker compose up -d
 Execute the Python validation script to verify engine rotation and failover:
 
 ```bash
-python3 test_searxng_gatling_gun.py
+python3 python3 test_searxng_revolver.py
 ```
 #### **Expected Output**
 ```text
-jesse@Jesse4:~/SearxngGatlingGun$  python3 test_searxng_gatling_gun.py
-Testing gatling gun at http://localhost:8081/search with 5 queries...
+jesse@Jesse4:~/SearxngGatlingGun$  python3 test_searxng_revolver.py
+Testing revolver at http://localhost:8081/search with 5 queries...
 
 ================================================================================
 [1/5] PASS | Query: 'linux kernel architecture'
-      Engine(s): ['yahoo'] | Total Hits: 7 | Time: 0.82s
+      Engine(s): ['bing'] | Total Hits: 10 | Time: 0.26s
 --------------------------------------------------------------------------------
-   1. Anatomy of the Linux kernel - IBM Developer
-      https://developer.ibm.com/articles/l-linux-kernel/
-   2. Architecture of Linux - GeeksforGeeks
-      https://www.geeksforgeeks.org/linux-unix/architecture-of-linux-operating-system/
-   3. Linux kernel - Wikipedia
-      https://en.wikipedia.org/wiki/Linux_kernel
-   4. Linux Kernel - GeeksforGeeks
-      https://www.geeksforgeeks.org/linux-unix/the-linux-kernel/
-   5. The Linux Kernel documentation
-      https://www.kernel.org/doc/html/latest/
-   6. What is the Linux kernel? - Red Hat
-      https://www.redhat.com/en/topics/linux/what-is-the-linux-kernel
-   7. CPU Architectures — The Linux Kernel documentation
-      https://www.kernel.org/doc/html/v5.15/arch.html
+   1. Download Linux | Linux.org
+      https://www.linux.org/pages/download/
+   2. Linux - Wikipedia
+      https://en.wikipedia.org/wiki/Linux
+   3. Linux.org
+      https://www.linux.org/
+   4. Download Linux Mint 22.3 - Linux Mint
+      https://www.linuxmint.com/download.php
+   5. What is Linux? - Linux.com
+      https://www.linux.com/what-is-linux/
+   6. Download - Get Ubuntu
+      https://ubuntu.com/download
+   7. Linux+ Certification V8 | CompTIA
+      https://www.comptia.org/en-us/certifications/linux/
+   8. Home - Linux Mint
+      https://www.linuxmint.com/
+   9. Linux Tutorial - GeeksforGeeks
+      https://www.geeksforgeeks.org/linux-unix/linux-tutorial/
+  10. List of Linux distributions - Wikipedia
+      https://en.wikipedia.org/wiki/List_of_Linux_distributions
 
 ================================================================================
 [2/5] PASS | Query: 'python asyncio event loop'
-      Engine(s): ['google cse'] | Total Hits: 20 | Time: 0.51s
+      Engine(s): ['google cse'] | Total Hits: 20 | Time: 0.90s
 --------------------------------------------------------------------------------
    1. Event loop — Python 3.15.3 documentation
       https://docs.python.org/3/library/asyncio-eventloop.html
-   2. Understanding Python's asyncio: A Deep Dive into the Event Loop
-      https://medium.com/delivus/understanding-pythons-asyncio-a-deep-dive-into-the-event-loop-89a6c5acbc84
-   3. Asyncio Architecture in Python: Event Loops, Tasks, and Futures ...
+   2. Asyncio Architecture in Python: Event Loops, Tasks, and Futures ...
       https://dev.to/imsushant12/asyncio-architecture-in-python-event-loops-tasks-and-futures-explained-4pn3
+   3. Understanding Python's asyncio: A Deep Dive into the Event Loop
+      https://medium.com/delivus/understanding-pythons-asyncio-a-deep-dive-into-the-event-loop-89a6c5acbc84
    4. Python's asyncio: A Hands-On Walkthrough
       https://realpython.com/async-io-python/
    5. Asyncio Finally Explained: What the Event Loop Really Does
       https://www.youtube.com/watch?v=RIVcqT2OGPA
-   6. Asyncio Event Loops Tutorial - TutorialEdge.net
-      https://tutorialedge.net/python/concurrency/asyncio-event-loops-tutorial/
-   7. How to Build Asyncio Event Loops in Python - OneUptime
+   6. How to Build Asyncio Event Loops in Python - OneUptime
       https://oneuptime.com/blog/post/2026-01-30-how-to-build-asyncio-event-loops-in-python/view
-   8. When to use asyncio.get_running_loop() vs asyncio.get_event_loop ...
-      https://stackoverflow.com/questions/65206110/when-to-use-asyncio-get-running-loop-vs-asyncio-get-event-loop
-   9. Asyncio Explained: Event Loop & Tasks (Python 2026 Tutorial)
-      https://www.youtube.com/watch?v=TUBL6rDSNvM
-  10. asyncio — Asynchronous I/O — Python 3.15.3 documentation
+   7. Asyncio Event Loops Tutorial - TutorialEdge.net
+      https://tutorialedge.net/python/concurrency/asyncio-event-loops-tutorial/
+   8. asyncio — Asynchronous I/O — Python 3.15.3 documentation
       https://docs.python.org/3/library/asyncio.html
+   9. When to use asyncio.get_running_loop() vs asyncio.get_event_loop ...
+      https://stackoverflow.com/questions/65206110/when-to-use-asyncio-get-running-loop-vs-asyncio-get-event-loop
+  10. Asyncio Explained: Event Loop & Tasks (Python 2026 Tutorial)
+      https://www.youtube.com/watch?v=TUBL6rDSNvM
   ... (10 more hits)
 
 ================================================================================
 [3/5] PASS | Query: 'kubernetes k3s networking'
-      Engine(s): ['bing'] | Total Hits: 10 | Time: 0.22s
+      Engine(s): ['bing'] | Total Hits: 10 | Time: 0.17s
 --------------------------------------------------------------------------------
-   1. Pastebin.com - #1 paste tool since 2002!
-      https://pastebin.com/
-   2. Pastebin.com - Login Page
-      https://pastebin.com/site/login
-   3. NubeColectiva's Pastebin - Pastebin.com
-      https://pastebin.com/u/NubeColectiva
-   4. Bagagwa Multi Chain Exploit - Pastebin.com
-      https://pastebin.com/hrRgDXLL
-   5. Syntax Highlighting Languages - Pastebin.com
-      https://pastebin.com/languages
-   6. Pastes Archive - Pastebin.com
-      https://pastebin.com/archive/progress
-   7. Pastebin.com - Developers API
-      https://pastebin.com/doc_api
-   8. Audio's Pastebin - Pastebin.com
-      https://pastebin.com/u/audio
-   9. Angel_wolf's Pastebin - Pastebin.com
-      https://pastebin.com/u/Angel_wolf
-  10. P3luca96's Pastebin - Pastebin.com
-      https://pastebin.com/u/P3luca96
+   1. Kubernetes
+      https://kubernetes.io/
+   2. Kubernetes Documentation
+      https://kubernetes.io/docs/home/
+   3. Kubernetes - Wikipedia
+      https://en.wikipedia.org/wiki/Kubernetes
+   4. Introduction to Kubernetes (K8s) - GeeksforGeeks
+      https://www.geeksforgeeks.org/devops/introduction-to-kubernetes-k8s/
+   5. GitHub - kubernetes/kubernetes: Production-Grade Container …
+      https://github.com/kubernetes/kubernetes
+   6. What is Kubernetes? - Red Hat
+      https://www.redhat.com/en/topics/containers/what-is-kubernetes
+   7. Kubernetes Tutorial - GeeksforGeeks
+      https://www.geeksforgeeks.org/devops/kubernetes-tutorial/
+   8. What Is Kubernetes? | Microsoft Azure
+      https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-kubernetes/?msockid=19a526ec13706fea2bd33edf127a6e41
+   9. What is Kubernetes? - Google Cloud
+      https://cloud.google.com/learn/what-is-kubernetes
+  10. What is Kubernetes? - IBM
+      https://www.ibm.com/think/topics/kubernetes
 
 ================================================================================
 [4/5] PASS | Query: 'docker multi stage build'
-      Engine(s): ['yahoo'] | Total Hits: 7 | Time: 0.60s
+      Engine(s): ['yahoo'] | Total Hits: 7 | Time: 0.52s
 --------------------------------------------------------------------------------
    1. Multi-stage builds | Docker Docs
       https://docs.docker.com/build/building/multi-stage/
@@ -127,14 +133,14 @@ Testing gatling gun at http://localhost:8081/search with 5 queries...
       https://www.docker.com/blog/multi-stage-builds/
    5. How to Build Smaller Container Images: Docker Multi-Stage ...
       https://labs.iximiuz.com/tutorials/docker-multi-stage-builds
-   6. How to Build Slim and Fast Docker Images with Multi-Stage Builds
+   6. Multi-stage Builds in Docker - DEV Community
+      https://dev.to/godofgeeks/multi-stage-builds-in-docker-g4i
+   7. How to Build Slim and Fast Docker Images with Multi-Stage Builds
       https://www.freecodecamp.org/news/build-slim-fast-docker-images-with-multi-stage-builds/
-   7. Docker multi-stage builds explained - Depot
-      https://depot.dev/blog/docker-multi-stage-builds
 
 ================================================================================
 [5/5] PASS | Query: 'rust memory safety'
-      Engine(s): ['google cse'] | Total Hits: 20 | Time: 0.33s
+      Engine(s): ['google cse'] | Total Hits: 20 | Time: 0.26s
 --------------------------------------------------------------------------------
    1. What does memory-safe *actually* mean : r/rust - Reddit
       https://www.reddit.com/r/rust/comments/1f59yz3/what_does_memorysafe_actually_mean/
@@ -144,14 +150,14 @@ Testing gatling gun at http://localhost:8081/search with 5 queries...
       https://en.wikipedia.org/wiki/Rust_(programming_language)
    4. Rust (despite the common understanding) is not a memory-safe ...
       https://news.ycombinator.com/item?id=33820918
-   5. There's a Lot More to Rust Than Memory Safety
-      https://www.minres.com/theres-a-lot-more-to-rust-than-memory-safety/
-   6. Memory Safety for Skeptics - Communications of the ACM
+   5. Memory Safety for Skeptics - Communications of the ACM
       https://cacm.acm.org/practice/memory-safety-for-skeptics/
-   7. Meet Safe and Unsafe - The Rustonomicon
-      https://doc.rust-lang.org/nomicon/meet-safe-and-unsafe.html
-   8. Rust memory safety explained | InfoWorld
+   6. LLM4C2Rust: Large Language Models for Automated Memory-Safe ...
+      https://arxiv.org/abs/2604.15485
+   7. Rust memory safety explained | InfoWorld
       https://www.infoworld.com/article/2336661/rust-memory-safety-explained.html
+   8. Meet Safe and Unsafe - The Rustonomicon
+      https://doc.rust-lang.org/nomicon/meet-safe-and-unsafe.html
    9. Memory Safety in Rust - AdaCore
       https://www.adacore.com/blog/memory-safety-in-rust
   10. Mastering Memory Safety: Rust's Defense Against Use After Free ...
@@ -159,20 +165,13 @@ Testing gatling gun at http://localhost:8081/search with 5 queries...
   ... (10 more hits)
 
 ================================================================================
-Engines observed in order: ['yahoo', 'google cse', 'bing', 'yahoo', 'google cse']
+Engines observed in order: ['bing', 'google cse', 'bing', 'yahoo', 'google cse']
 Unique engines hit:        3/4
 RESULT: PARTIAL/FAIL
   - Engines not hit (may have returned 0 results & failed over): ['duckduckgo']
 
 --- Container [rotator] Logs ---
-[rotator] OK via engine='google cse' (20 results)
-[rotator] Attempt 1/4: engine='duckduckgo' returned 0 results (CAPTCHA), failing over to next least-recent engine...
-[rotator] OK via engine='bing' (10 results)
-[rotator] OK via engine='yahoo' (7 results)
-[rotator] OK via engine='google cse' (20 results)
-[rotator] Attempt 1/4: engine='duckduckgo' returned 0 results (CAPTCHA), failing over to next least-recent engine...
-[rotator] OK via engine='bing' (10 results)
-[rotator] OK via engine='yahoo' (7 results)
+[rotator] Attempt 1/4: engine='yahoo' returned 0 results (parsing error), failing over to next least-recent engine...
 [rotator] OK via engine='google cse' (20 results)
 [rotator] Attempt 1/4: engine='duckduckgo' returned 0 results (CAPTCHA), failing over to next least-recent engine...
 [rotator] OK via engine='bing' (10 results)

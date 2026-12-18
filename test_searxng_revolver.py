@@ -35,7 +35,7 @@ def query_rotator(query: str) -> dict:
 
 
 def main():
-    print(f"Testing gatling gun at {ROTATOR_URL} with {len(TEST_QUERIES)} queries...\n")
+    print(f"Testing revolver at {ROTATOR_URL} with {len(TEST_QUERIES)} queries...\n")
     engines_used = []
     failures = []
 
