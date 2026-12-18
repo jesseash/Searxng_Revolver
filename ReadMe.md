@@ -1,4 +1,4 @@
-# **SearXNG Gatling Gun**
+# **SearXNG Revolver**
 
 ## **Requirements**
 
