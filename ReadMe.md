@@ -36,7 +36,7 @@ sudo docker compose up -d
 Execute the Python validation script to verify engine rotation and failover:
 
 ```bash
-python3 python3 test_searxng_revolver.py
+python3 test_searxng_revolver.py
 ```
 #### **Expected Output**
 ```text
