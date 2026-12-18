@@ -40,7 +40,7 @@ python3 python3 test_searxng_revolver.py
 ```
 #### **Expected Output**
 ```text
-jesse@Jesse4:~/SearxngGatlingGun$  python3 test_searxng_revolver.py
+
 Testing revolver at http://localhost:8081/search with 5 queries...
 
 ================================================================================
