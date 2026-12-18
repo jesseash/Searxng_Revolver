@@ -1,6 +1,6 @@
 services:
   searxng:
-    image: ghcr.io/jesseash/searxng-engine-bin:latest
+    image: ghcr.io/jesseash/searxngbinv2:latest
     pull_policy: always
     container_name: searxng-gatling-bin
     restart: unless-stopped
